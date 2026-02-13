@@ -1,0 +1,45 @@
+/* Settings */
+.settings-form {
+  max-width: 600px;
+}
+
+.supplier-form {
+  max-width: 600px;
+  background-color: var(--light);
+  padding: 16px;
+  border-radius: 4px;
+}
+
+/* Suppliers List */
+.suppliers-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.supplier-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.supplier-card h4 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.supplier-card p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--secondary);
+}
+
+.supplier-card .card-actions {
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .suppliers-list {
+    grid-template-columns: 1fr;
+  }
+}

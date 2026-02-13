@@ -1,0 +1,86 @@
+/* Billing */
+.billing-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.billing-form {
+  max-width: 100%;
+}
+
+.billing-form .item-row {
+  background-color: var(--light);
+  padding: 16px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.billing-form .item-row .btn {
+  align-self: flex-end;
+}
+
+/* Data Table */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.data-table thead {
+  background-color: var(--primary);
+  color: white;
+}
+
+.data-table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.data-table tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.2s;
+}
+
+.data-table tbody tr:hover {
+  background-color: var(--light);
+}
+
+.data-table td {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: var(--dark);
+}
+
+.invoice-card p {
+  margin-bottom: 0;
+  font-size: 14px;
+  color: var(--secondary);
+  min-width: 150px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.invoice-card .card-actions {
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .billing-form .item-row {
+    grid-template-columns: 1fr;
+  }
+
+  .invoices-list {
+    grid-template-columns: 1fr;
+  }
+}

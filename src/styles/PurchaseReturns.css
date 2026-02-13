@@ -1,0 +1,245 @@
+/* Purchase Returns Module */
+.purchase-returns-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.purchase-return-form {
+  max-width: 100%;
+  margin-bottom: 24px;
+}
+
+.purchase-return-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.purchase-return-form .item-row {
+  background-color: var(--light);
+  padding: 16px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr auto;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.purchase-return-form .form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Purchase Returns List */
+.purchase-returns-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.purchase-return-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.return-header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--light);
+}
+
+.return-header-info > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.return-header-info h4 {
+  color: var(--primary);
+  margin: 0;
+  font-size: 18px;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-approved {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-completed {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.status-rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Return Type Badges */
+.type-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.type-defective {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.type-expired {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.type-unsold {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+.type-damaged {
+  background-color: #ffe4e6;
+  color: #9f1239;
+}
+
+.type-wrong {
+  background-color: #fef08a;
+  color: #854d0e;
+}
+
+.type-other {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.return-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.return-details p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--secondary);
+}
+
+.return-details strong {
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.return-items-summary {
+  background-color: var(--light);
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.return-items-summary strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--dark);
+}
+
+.return-items-summary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.return-items-summary li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--secondary);
+}
+
+.return-items-summary li:last-child {
+  border-bottom: none;
+}
+
+.return-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.status-text {
+  color: var(--success);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Alert Box */
+.stock-warning {
+  background-color: #fef3c7;
+  border-left: 4px solid #f59e0b;
+  padding: 12px;
+  margin: 16px 0;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #92400e;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .purchase-return-form .item-row {
+    grid-template-columns: 1fr;
+  }
+
+  .purchase-return-form .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .return-details {
+    grid-template-columns: 1fr;
+  }
+
+  .return-header-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .return-header-info > div {
+    flex-wrap: wrap;
+  }
+
+  .return-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .return-actions button {
+    width: 100%;
+  }
+}
